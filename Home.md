@@ -1,1 +1,152 @@
-Welcome to the slender-fortress wiki!
+# Welcome
+
+Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, and information will be located here.
+
+## Tutorials: ##
+
+[Setting up a Slender Fortress server](https://github.com/KitRifty/slender-fortress/wiki/Setting-up-a-Slender-Fortress-server)
+
+## Useful links: ##
+
+[List of console commands and variables](https://github.com/KitRifty/slender-fortress/wiki/List-of-console-commands-and-variables)
+
+[List of map entities](https://github.com/KitRifty/slender-fortress/wiki/List-of-map-entities)
+
+[Frequently asked questions](https://github.com/KitRifty/slender-fortress/wiki/FAQ)
+
+[Official TF2 Wiki page](http://wiki.teamfortress.com/wiki/Slender_Fortress)
+
+## Download links: ##
+
+[Plugin files](https://bitbucket.org/KitRifty/slender-fortress/get/master.zip)
+
+[Required content pack (includes files for fast download server)](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Custom%20Content.zip)
+
+[Map pack (for your game server and/or client)](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Maps%20(server).zip)
+
+[Map pack (for your fast download server)](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Maps%20(FastDL).zip)
+
+## Bonus content: ##
+
+[Slendyclaws - XMAS SLENDER (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Slender_XMAS.rar)
+
+-------------------------------
+
+[Amnesia Grunt Boss (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/grunt.rar)
+
+[Amnesia's Suitor (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Suitor.rar)
+
+[Cellars B4A Update](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_cellars_b4a.rar)
+
+-------------------------------
+
+[Cry of Fear's Sawrunner (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Sawrunner.rar)
+
+[Cry of Fear's Simon (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Simon.rar)
+
+-------------------------------
+
+[Doom's Hellknight (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Hellknight.rar)
+
+[Doom's Guardian (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Guardian.rar)
+
+[Hellfire B1A update](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_hellfire_b1a.rar)
+
+-------------------------------
+
+[Outlast Update (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Outlast.rar)
+
+[Abandoned B2 Update](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_abandoned_b2.rar)
+
+[Outlast Update - Part 2 (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Outlast_Part_2.rar)
+
+-------------------------------
+
+[Killing Floor Update (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Killing%20Floor.rar)
+
+-------------------------------
+
+[Glubs Boss Pack (29/08/2014)](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2_Boss_Pack_29_08_2014.rar)
+
+[TF2 Boss Pack (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/TF2.rar)
+
+[Tyrpo (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Tyrpo.rar)
+
+[Villar (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Villar.rar)
+
+[BEN Drowned (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/BEN.rar)
+
+[Easter Bunny (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Bunny.rar)
+
+## Optional content: ##
+
+[Glubbable's Map Pack](https://bitbucket.org/KitRifty/slender-fortress/downloads/glubs_maps_2014.rar)
+
+While the main map pack isn't always updated, its best to check this pack just incase any maps haven't been included yet, rather than having to redownload the whole thing, this includes all of my latest maps atm.
+
+[Weepers B3 & Abyss V3](https://bitbucket.org/KitRifty/slender-fortress/downloads/weepers_and_abyss.rar)
+
+[Atomics B3](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_atomics_b3.rar)
+
+[No Exit B1A (Remake of Narry's Noexit)](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_noexit_b1a.rar)
+
+[Sector Six B1B (Incase you don't want to redownload the hellknight pack)](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_sector_six_b1b.rar)
+
+[Forgotten Tomb B2](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_forgotten_tomb_b2.rar)
+
+[Lobbys B2](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_lobbys_b2.rar)
+
+[Frost Run B4](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_frost_run_b4.rar)
+
+[Abyss V4B](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_the_abyss_v4b.rar)
+
+[Sewer Resurrection](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_sewer_b1a.rar)
+
+[Claustrophobia](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_claustrophobia_b1.rar)
+
+[Swamp V3](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_swamp_v3.rar)
+
+[Lockers B5A](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_lockers_b5a.rar)
+
+[Sanatorium B2](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_sanatorium_b2.rar)
+
+[Atomics B4A](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_atomics_b4a.rar)
+
+[Gutters B2B](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_gutters_b2b.rar)
+
+## Special thanks: ##
+
+**Mark J. Hadley (AgentParsec)** - for the entire concept of Slender itself, of course! And the static sound effects and ambient music as well.
+
+**Marc Steene** - for the default intro music.
+
+**Jason278** - for creating the page models
+
+**Mammoth Mogul** - for being a *GREAT* test subject.
+
+**Egosins** - for setting up couple of servers to help get this going.
+
+**Narry Gewman** - for importing a Slender Man model and creating the map *slender_noexit*.
+
+**Somberguy** - for providing suggestions and support.
+
+**Voonyl/Tristtess** - for providing suggestions, support, and lotsa custom content such as creating the custom skin for the Rake. Also created the maps *slender_asylum_redux* and *slender_cry_of_fear*!
+
+**Simply Delicious** - for the AWESOME camera overlays and working on the maps: *The Abyss*, *Hellfire*, *SCP-087-B* *The Ward* *Abandoned* *Elementary* & *Sanatorium*!
+
+**Glubbable** - for providing suggestions, support, and offered to help test out Slender Fortress outside of NLR. Also for working on a *TON* of maps, which are: *Abandoned, Alpha Complex, Atomics, Cellars, Claustrophobia, Elementary, Forgotten Tomb, Frost Run, Gutters, Hellfire, Lobbys, Lockers, Noexit Remake, Sanatorium, SCP_087_B, Sector Six, Sewer, The Ward & Weepers!*
+
+**Alphonse** - for providing the Christmas Slender & Villar
+
+And to all the people who volunteered to test this out from the beginning:
+
+* **Tofu**
+* **Ace-Dashie**
+* **Hobbes**
+* **Diskein**
+* **111112oo**
+* **Incoheriant Chipmunk**
+* **Shrow**
+* **Liquid Vita**
+* **Pinkle D Lies**
+* **Ultimatefry**
