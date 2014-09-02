@@ -1,3 +1,5 @@
+![logo](https://cloud.githubusercontent.com/assets/4492504/4125890/ff16b996-32e5-11e4-96b9-102fc0175adf.jpg)
+
 Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, and information will be located here.
 
 ## Tutorials: ##
