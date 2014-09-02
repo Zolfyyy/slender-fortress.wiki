@@ -1,5 +1,3 @@
-# Welcome
-
 Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, and information will be located here.
 
 ## Tutorials: ##
