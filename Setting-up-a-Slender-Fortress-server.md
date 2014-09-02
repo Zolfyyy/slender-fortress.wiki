@@ -50,7 +50,7 @@ When all of that is done, it's time to move on to the final step: preparing the 
 
 So you've installed the server plugin files and the custom content and everything, but now you have to configure your server to actually work with the plugin itself.
 
-First of all, please read the [list of commands and console variables page](https://bitbucket.org/KitRifty/slender-fortress/wiki/List%20of%20console%20commands%20and%20variables) in order to get yourself more familiarized with the gamemode. You can set console variables to certain values upon map change by entering them into your "cfg/server.cfg" file.
+First of all, please read the [list of commands and console variables page](https://github.com/KitRifty/slender-fortress/wiki/List-of-console-commands-and-variables) in order to get yourself more familiarized with the gamemode. You can set console variables to certain values upon map change by entering them into your "cfg/server.cfg" file.
 
 All of the plugin files should already be placed in their correct directories when you extracted them from the .zip file, so there's no need to start moving them around. In addition, all of the Slender Fortress configurations and boss profiles packed in the .zip file should already work as it is right now.
 
