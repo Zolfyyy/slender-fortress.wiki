@@ -18,7 +18,7 @@ Before anything, Slender Fortress does require a fairly short number of extensio
 
 ### Installing the plugin files ###
 
-Download the plugin files [here](https://bitbucket.org/KitRifty/slender-fortress/get/master.zip), then extract all the files into your gameserver folder. If you don't know where to extract it, it is the folder where the file "gameinfo.txt" is located. If asked to replace, then select Yes.
+Download the plugin files [here](https://github.com/KitRifty/slender-fortress/archive/master.zip), then extract all the files into your gameserver folder. If you don't know where to extract it, it is the folder where the file "gameinfo.txt" is located. If asked to replace, then select Yes.
 
 # Step two: Installing the custom content #
 
