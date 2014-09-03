@@ -2,7 +2,7 @@ This tutorial will help guide you through the steps in installing the Slender Fo
 
 This tutorial will assume that you have already had at least *some* experience in installing files into servers.
 
-# Step one: Installing the plugin itself #
+# Step one: Installing the plugin #
 
 ### Extensions ###
 
