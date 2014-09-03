@@ -1,1 +1,0 @@
-[Console commands and variables](https://github.com/KitRifty/slender-fortress/wiki/List-of-console-commands-and-variables)
