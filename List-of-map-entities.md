@@ -48,7 +48,7 @@ When # amount of pages have been collected, this entity will fire its Trigger in
 
 Custom music that will replace the default page music/ambience. This entity will only play if the total page amount collected in the round is within the range defined by the two # signs, which are numbers. These numbers are **INCLUSIVE**. It should be self-explanatory at where to put your sound path in the entity.
 
-# Intro
+# Intro Sequence
 ### sf2_intro_fade (env_fade) ###
 
 A fade that determines the overall duration of the intro sequence of the map (via the Hold Time keyvalue). The game will fade the players' screens in after the intro sequence using data gathered from this entity. Color is supported.
