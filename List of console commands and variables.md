@@ -76,6 +76,8 @@ The following contents are console variables, which means they cannot be entered
 
 **sf2_maxplayers** - Defines the maximum amount of players that can be chosen to play on RED team. This is dynamic and can be changed by the map. Default is *5*.
 
+**sf2_maxplayers_override** - If set to a value other than -1, this will override the maximum amount of players set by sf2_maxplayers. Use this if you feel changing the maximum amount of players per map manually, or set an amount temporarily. Default is *-1*.
+
 **sf2_difficulty** - Determines the current difficulty of the round. Can only be a value ranging from 1 to 3.  1 = Normal, 2 = Hardcore, 3 = Insane. The difficulty is reset to 1 at the start of each round. Players on RED team can vote to change the difficulty. Default is *1*.
 
 **sf2_warmupround** - If set to 1, then a "warmup round" will initiate on the "Waiting For Players" round and the round after that. During the warmip round, all players will be set on BLU and given their full loadouts to kill each other with.
