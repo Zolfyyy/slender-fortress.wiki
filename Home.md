@@ -14,8 +14,7 @@ Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, a
 
 [Frequently asked questions](https://github.com/KitRifty/slender-fortress/wiki/FAQ)
 
-[Official TF2 Wiki page](http://wiki.teamfortress.com/wiki/Slender_Fortress)
-
+[Team Fortress 2 Wiki page](http://wiki.teamfortress.com/wiki/Slender_Fortress)
 ## Download links: ##
 
 [Plugin files](https://github.com/KitRifty/slender-fortress/releases)
