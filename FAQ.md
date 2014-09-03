@@ -12,9 +12,10 @@ A. It could any of these reasons:
 
 Please check with each of those reasons and correct them appropriately.
 
-### Q. The server is crashing constantly! ###
+### Q. The server is crashing constantly!
+A. First, check if this crash isn't being caused by another plugin installed on your server. If in the case that you are certain that Slender Fortress is crashing the server, then read on.
 
-A. This is usually caused by TF2 updates, which can potentially break some parts of the gamemode. In most cases it won't render it unfixable, but try to see if your gamedata is fully updated by going to [this website](http://www.sourcemodplugins.org/vtableoffsets/tf). It might not update immediately when the TF2 update is released, so it may take some time.
+This is usually caused by TF2 updates, which can potentially break some parts of the gamemode. In most cases it won't render it unfixable, but try to see if your gamedata is fully updated by going to [this website](http://www.sourcemodplugins.org/vtableoffsets/tf). It might not update immediately when the TF2 update is released, so it may take some time.
 
 If updating the gamedata does nothing, then send in an issue about it here.
 
