@@ -130,7 +130,7 @@ While the main map pack isn't always updated, its best to check this pack just i
 
 **Somberguy** - for providing suggestions and support.
 
-**Voonyl/Tristtess** - for providing suggestions, support, and lotsa custom content such as creating the custom skin for the Rake. Also created the maps *slender_asylum_redux* and *slender_cry_of_fear*!
+**Omi-Box** - for providing suggestions, support, and lotsa custom content such as creating the custom skin for the Rake. Also created the maps *slender_asylum_redux* and *slender_cry_of_fear*!
 
 **Simply Delicious** - for the AWESOME camera overlays and working on the maps: *The Abyss*, *Hellfire*, *SCP-087-B* *The Ward* *Abandoned* *Elementary* & *Sanatorium*!
 
