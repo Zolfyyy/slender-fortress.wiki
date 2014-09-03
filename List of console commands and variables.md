@@ -162,7 +162,7 @@ The following contents are console variables, which means they cannot be entered
 
 **sf2_newbossround_mode** - Determines the behavior of a new boss round duration. It functions similarly to the sf2_specialround_mode console variable, except it deals with new boss selection for the next round. Default is *0*.
 
-**sf2_newbossround_interval** - Determines how many normal rounds must be completed before a new boss is chosen for the next round. Special Rounds will not affect this interval. Default is *3*.
+**sf2_newbossround_interval** - Determines how many normal rounds must be completed before a new boss is chosen for the next round. Setting this to 0 will cause the game to always choose a random boss on every round. Special Rounds will not affect this interval. Default is *3*.
 
 ### Miscellaneous variables:
 
