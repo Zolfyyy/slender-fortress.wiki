@@ -21,7 +21,7 @@ Download the plugin files from the latest release [here](https://github.com/KitR
 
 Of course, having a gamemode name that includes "Slender" in it already tells you that there's going to be custom content involved.
 
-### Extracting the models, materials, and the sounds ###
+### Models, materials, and sounds ###
 
 Download the models, materials, and the sounds [here](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Custom%20Content.zip). Then when it is finished downloading, open up the "gameserver" folder and extract/upload all the contents directly into your game server.
 
@@ -33,7 +33,7 @@ If asked to replace, select Yes.
 
 If you have a fast download server, go back into the .zip file and this time, open up the "fastdl" folder. Then, upload the files onto your fast download server. The directory names inside the "fastdl" folder should already tell you where they need to go.
 
-### Extracting the maps ###
+### Maps ###
 
 After the models, materials, and the sounds, the maps come next. Because of the large size of the majority of the maps, the "gameserver" and the "fastdl" folders of the maps have been separated into two different .zip files.
 
