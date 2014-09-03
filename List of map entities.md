@@ -40,13 +40,19 @@ If you don't want your page spawnpoint to have a group, just simply put the targ
 
 Place this entity anywhere in the map and the page models will be based off of this entity's model.
 
-### sf2_onpagecount_# (logic_relay) ###
+### sf2_page_message (game_text) ###
 
-When # amount of pages have been collected, this entity will fire its Trigger input. Replace the # sign with the number you want.
+Message shown when a page is grabbed. The "Message" field MUST have two "%d" strings in it. They will be replaced with the current page count and the maximum page count, respectively. 
+
+For example: *%d out of %d pages collected*. The first %d will be replaced with the current page count, and the second %d will be replaced with the maximum page count.
 
 ### sf2_page_music_#-# (ambient_generic) ###
 
 Custom music that will replace the default page music/ambience. This entity will only play if the total page amount collected in the round is within the range defined by the two # signs, which are numbers. These numbers are **INCLUSIVE**. It should be self-explanatory at where to put your sound path in the entity.
+
+### sf2_onpagecount_# (logic_relay) ###
+
+When # amount of pages have been collected, this entity will fire its Trigger input. Replace the # sign with the number you want.
 
 # Intro Sequence
 ### sf2_intro_fade (env_fade) ###
@@ -89,12 +95,6 @@ Where players spawn after escaping or winning in general.
 ### sf2_escape_time_limit_# (info_target) ###
 
 How much time is given to escape. This will not add to the current time, rather replace it. Replace the # sign with the number of seconds you want.
-
-### sf2_page_message (game_text) ###
-
-Message shown when a page is grabbed. The "Message" field MUST have two "%d" strings in it. They will be replaced with the current page count and the maximum page count, respectively. 
-
-For example: *%d out of %d pages collected*. The first %d will be replaced with the current page count, and the second %d will be replaced with the maximum page count.
 
 ### sf2_escape_message (game_text) ###
 
