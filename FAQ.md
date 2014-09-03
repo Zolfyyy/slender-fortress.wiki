@@ -1,7 +1,7 @@
 We all have questions to ask, but sometimes you might have a question that has already been answered! Here are some questions that are commonly asked.
 
 ## Q. Help! Slender Fortress isn't running!
-A. It could any of these reasons: 
+It could any of these reasons: 
 
 1. SourceMod is not installed.
 1. The plugin is not installed on the game server.
@@ -13,7 +13,7 @@ A. It could any of these reasons:
 Please check with each of those reasons and correct them appropriately.
 
 ## Q. The server is crashing constantly!
-A. First, check if this crash isn't being caused by another plugin installed on your server. If in the case that you are certain that Slender Fortress is crashing the server, then read on.
+First, check if this crash isn't being caused by another plugin installed on your server. If in the case that you are certain that Slender Fortress is crashing the server, then read on.
 
 This is usually caused by TF2 updates, which can potentially break some parts of the gamemode. In most cases it won't render it unfixable, but try to see if your gamedata is fully updated by going to [this website](http://www.sourcemodplugins.org/vtableoffsets/tf). It might not update immediately when the TF2 update is released, so it may take some time.
 
@@ -21,9 +21,9 @@ If updating the gamedata does nothing, then send in an issue about it here.
 
 ## Q. The bosses aren't spawning on the map. Why? ###
 
-A. There are several reasons why. First, does the map have a .nav file? Second, is the .nav file installed within the maps directory? If the answer is no to either of them, make sure that there is a .nav file associated with the map and that said .nav file is located within the maps directory. Slender Fortress uses the Navigation Mesh not only for boss navigation, but also for boss placement as well.
+First check if there is a .nav file for the map and that it is installed in your maps directory. A .nav file is required because the game uses the Navigation Mesh system to determine possible spawn points and, of course, for bosses to navigate around the map.
 
-If the answer is yes to both of the questions, check your boss's "teleport" keyvalues. Try setting the maximum teleport range to a higher value, because the way the game works is first it picks a player, then it searches outwards from that player any adjacent nav areas within distance between the minimum and maximum values. The boss will not spawn if no suitable nav areas are found within range.
+If your .nav file is installed on the server correctly and the boss still isn't spawning, check your boss's "teleport" keyvalues. Try setting the maximum teleport range to a higher value, because the way the game determines spawn points is first it picks a player, then it searches outwards from that player any adjacent nav areas within distance between the minimum and maximum values. The boss will not spawn if no suitable nav areas are found within range.
 
 ## Q. The animations aren't working for some of the bosses! ###
 
