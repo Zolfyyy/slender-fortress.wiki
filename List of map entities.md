@@ -7,7 +7,7 @@ Sets the number of pages per round on a map. You can have more page spawns than 
 
 ### sf2_maxplayers_# (info_target) ###
 
-Specifies the number of players per round.
+Specifies the number of players per round. This is the same as modifying the sf2_maxplayers console variable.
 
 ### sf2_time_limit_# (info_target) ###
 
