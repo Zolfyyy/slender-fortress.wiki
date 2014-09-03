@@ -4,7 +4,7 @@ This tutorial will assume that you have already had at least *some* experience i
 
 # Step one: Installing the plugin itself #
 
-### Installing the required extensions ###
+### Extensions ###
 
 Before anything, Slender Fortress does require a fairly short number of extensions. Make sure that your server has each of these extensions updated and running, or else Slender Fortress will not run!
 
@@ -13,11 +13,11 @@ Before anything, Slender Fortress does require a fairly short number of extensio
 * [DHooks](http://forums.alliedmods.net/showthread.php?t=180114)
 * [SourcePawn NavMesh](https://github.com/KitRifty/sourcepawn-navmesh) - NOTE: This is a custom plugin developed by me for use with the boss AI and placement, but it can also be used for other plugins if need be. All functions are listed in the .inc file.
 
-### Installing the plugin files ###
+### Plugin files ###
 
 Download the plugin files from the latest release [here](https://github.com/KitRifty/slender-fortress/releases), then extract all the files into your gameserver folder. If you don't know where to extract it, it is the folder where the file "gameinfo.txt" is located. If asked to replace, then select Yes.
 
-# Step two: Installing the custom content #
+# Step two: Custom content #
 
 Of course, having a gamemode name that includes "Slender" in it already tells you that there's going to be custom content involved.
 
