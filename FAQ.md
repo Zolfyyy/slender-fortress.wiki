@@ -1,8 +1,6 @@
 We all have questions to ask, but sometimes you might have a question that has already been answered! Here are some questions that are commonly asked.
 
 ### Q. Help! Slender Fortress isn't running!
-***
-
 A. It could any of these reasons: 
 
 1. SourceMod is not installed.
