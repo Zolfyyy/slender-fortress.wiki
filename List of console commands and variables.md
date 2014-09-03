@@ -96,7 +96,7 @@ The following contents are console variables, which means they cannot be entered
 
 **sf2_boss_profile_override** - Overrides which boss will be chosen in the next round. This will only apply to the first boss chosen.
 
-### Player variables
+### Player-specific variables:
 
 **sf2_player_voice_distance** - Determines the maximum distance (in world units) that RED players will be able to hear each other on voice chat. Set this to 0 if you want them to be able to hear each other at any distance. Default is *800*.
 
@@ -156,7 +156,7 @@ The following contents are console variables, which means they cannot be entered
 
 **sf2_specialround_interval** - Determines how many normal rounds must be completed before a Special Round can occur. New boss rounds will not affect this interval. Default is *5*.
 
-### New boss round variables:
+### Special boss round variables:
 
 **sf2_newbossround_forceenable** - Overrides whether a new boss will be chosen on the next round or not. If set to 1, then the next round will feature a randomly-chosen boss. Set to -1 to disable the override and let the game choose. Default is *-1*.
 
