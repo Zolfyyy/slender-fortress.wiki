@@ -18,7 +18,7 @@ Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, a
 
 ## Download links: ##
 
-[Plugin files](https://github.com/KitRifty/slender-fortress/archive/master.zip)
+[Plugin files](https://github.com/KitRifty/slender-fortress/releases)
 
 [Required content pack (includes files for fast download server)](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Custom%20Content.zip)
 
