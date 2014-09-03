@@ -1,4 +1,4 @@
-All the contents listed below are all the console commands and variables that Slender Fortress creates.
+All the contents listed below are all the console commands and variables that Slender Fortress creates and uses.
 
 ## Console/Say commands
 
