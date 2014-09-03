@@ -32,7 +32,6 @@ A. Check the paths of the models names in the "profiles.cfg" file, which is loca
 This is incorrect:
 
 ```
-#!
 Actual file path: models/CoF/slowerno.mdl
 In profiles.cfg: models/cof/slowerno.mdl
 
@@ -42,7 +41,6 @@ This is what it should look like:
 
 
 ```
-#!
 Actual file path: models/CoF/slowerno.mdl
 In profiles.cfg: models/CoF/slowerno.mdl
 
