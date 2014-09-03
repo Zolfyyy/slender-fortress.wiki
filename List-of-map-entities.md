@@ -105,9 +105,9 @@ Message shown when you need to escape.
 Tells the SF2 gamemode that this map supports custom escape music. If placed on the map, the game will stop the page music and start playing the escape music.
 
 #Bosses
-### sf2_boss_override_<name> (info_target) ###
+### sf2_boss_override_(name) (info_target) ###
 
-Forces what the first boss will be per round. Replace <name> with the boss you want. Available boss names: slenderman, rake, scp-173, weepingangel, ben, slowerno
+Forces what the first boss will be per round. Replace (name) with the _profile_ name of the boss you want (not the name defined by the "name" keyvalue in your boss profile).
 
 **NOTE: IF YOU SPAWN THIS ONLY THE BOSS YOU SET WILL SPAWN!**
 
