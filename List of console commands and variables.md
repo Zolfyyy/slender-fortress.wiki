@@ -8,7 +8,7 @@ Some commands use parameters in order to be executed properly, so the commands a
 
 If in doubt about the parameters of a command while in-game, simply type in only the command name and it will print out instructions on how it should be used.
 
-## Generic player commands:
+## Generic:
 
 These are commands that any player can execute.
 
@@ -30,7 +30,7 @@ These are commands that any player can execute.
 
 **sm_flashlight** - Custom command that players can bind a key to that toggles their flashlight. This is for players who prefer not to use their secondary-attack button as a way to toggle their flashlight.
 
-## Admin commands:
+## Admin-only:
 
 These are commands that only admins with the "slay" flag can execute. It is *highly recommended* that admins instead use the built-in SourceMod command **sm_admin** (or !admin in chat) to execute these commands safely and more efficiently.
 
@@ -58,7 +58,7 @@ These are commands that only admins with the "slay" flag can execute. It is *hig
 
 The following contents are console variables, which means they cannot be entered as commands in the console or the chat. They have to be either set in the server console, or by using the **sm_cvar** command.
 
-## General variables:
+## General:
 
 **sf2_enabled** - Enables/disables the Slender Fortress gamemode. This will only take effect on map change. Default is *1*.
 
@@ -90,7 +90,7 @@ The following contents are console variables, which means they cannot be entered
 
 **sf2_block_suicide_during_round** - If set to 1, then RED players will not be allowed to suicide when the round is not in a grace period.
 
-## Boss variables:
+## Boss-specific:
 
 **sf2_boss_main** - Defines the boss that is normally chosen per round, excluding special rounds and new boss rounds. Default is *slenderman*.
 
@@ -132,7 +132,7 @@ The following contents are console variables, which means they cannot be entered
 
 **sf2_player_pvparena_collisions** - Determines if players should collide with each other in the PvP Arena.
 
-## Anti-camping system variables:
+## Anti-camping system:
 
 **sf2_anticamping_enabled** - Enables/disables the built-in anti-camping system for RED players. If set to 1, then the system will kill players that do not move from their spot in a certain amount of time. Default is *1*.
 
@@ -146,7 +146,7 @@ The following contents are console variables, which means they cannot be entered
 
 **sf2_anticamping_no_strike_boss_distance** - If a player is this close to a boss, then the anti-camping system will not give the player a strike on normal conditions. Default is *512*.
 
-## Special round variables:
+## Special round:
 
 **sf2_specialround_mode** - Determines the behavior of Special Round duration. If set to 0, then the next round after the Special Round will be a normal round. If set to 1, then the Special Round will carry on to the next round until all players have gotten a chance to play the Special Round. Players that reset their queue points, join Spectator, or have recently joined will not be counted when determining the Special Round duration. Default is *0*.
 
@@ -156,7 +156,7 @@ The following contents are console variables, which means they cannot be entered
 
 **sf2_specialround_interval** - Determines how many normal rounds must be completed before a Special Round can occur. New boss rounds will not affect this interval. Default is *5*.
 
-## Special boss round variables:
+## Special boss round:
 
 **sf2_newbossround_forceenable** - Overrides whether a new boss will be chosen on the next round or not. If set to 1, then the next round will feature a randomly-chosen boss. Set to -1 to disable the override and let the game choose. Default is *-1*.
 
@@ -164,6 +164,6 @@ The following contents are console variables, which means they cannot be entered
 
 **sf2_newbossround_interval** - Determines how many normal rounds must be completed before a new boss is chosen for the next round. Setting this to 0 will cause the game to always choose a random boss on every round. Special Rounds will not affect this interval. Default is *3*.
 
-## Miscellaneous variables:
+## Miscellaneous:
 
 **sf2_20dollarmode** - Enables/disables $20 mode. If set to 1, then every time a player's Sanity starts dropping, an additional (usually silly) sound loop is played along with it.
