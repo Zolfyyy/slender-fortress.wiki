@@ -58,6 +58,7 @@ Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, a
 [Abandoned B2 Update](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_abandoned_b2.rar)
 
 [Outlast Update - Part 2 (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Outlast_Part_2.rar)
+[The Ward B2 Update](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_the_ward_b2.rar)
 
 -------------------------------
 
@@ -112,6 +113,8 @@ While the main map pack isn't always updated, its best to check this pack just i
 [Atomics B4A](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_atomics_b4a.rar)
 
 [Gutters B2B](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_gutters_b2b.rar)
+
+[4Way V3 Fix](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_4way_v3_fix.rar)
 
 ## Special thanks: ##
 
