@@ -58,6 +58,7 @@ Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, a
 [Abandoned B2 Update](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_abandoned_b2.rar)
 
 [Outlast Update - Part 2 (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Outlast_Part_2.rar)
+
 [The Ward B2 Update](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_the_ward_b2.rar)
 
 -------------------------------
