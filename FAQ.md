@@ -4,16 +4,16 @@ We all have questions to ask, but sometimes you might have a question that has a
 It could any of these reasons: 
 
 1. SourceMod is not installed or is not updated. **Version 1.6.3 and above is required.**
-1. The plugin is not installed on the game server.
-1. The required extensions are not installed or up-to-date on the game server.
-1. The plugin's gamedata is missing or is out of date.
+1. The plugin is not installed correctly.
+1. Some or all the required extensions are not installed or updated on the game server.
+1. Gamedata is missing or is outdated.
 1. The console variable **sf2_enabled** is set to 0.
 1. The console variable **sf2_slendermapsonly** is set to 1 and the current map name is not prefixed with "slender_" or "sf2_". In other words, you're not on a Slender Fortress map.
 
 Please check with each of those reasons and correct them appropriately.
 
 ## Q. The server is crashing constantly!
-First, check if this crash isn't being caused by another plugin installed on your server. If in the case that you are certain that Slender Fortress is crashing the server, then read on.
+First, check if this crash isn't being caused by another plugin installed on your server. Make sure that you are using the latest stable version of SourceMod and your extensions and plugins are updated. If in the case that you are certain that Slender Fortress is crashing the server, then read on.
 
 This is usually caused by TF2 updates, which can potentially break some parts of the gamemode. In most cases it won't render it unfixable, but try to see if your gamedata is fully updated by going to [this website](http://www.sourcemodplugins.org/vtableoffsets/tf). It might not update immediately when the TF2 update is released, so it may take some time.
 
