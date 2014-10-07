@@ -3,7 +3,7 @@ We all have questions to ask, but sometimes you might have a question that has a
 ## Q. Help! Slender Fortress isn't running!
 It could any of these reasons: 
 
-1. SourceMod is not installed.
+1. SourceMod is not installed or is not update. **Version 1.6.3 and above is required.**
 1. The plugin is not installed on the game server.
 1. The required extensions are not installed or up-to-date on the game server.
 1. The plugin's gamedata is missing or is out of date.
