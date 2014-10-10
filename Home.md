@@ -85,8 +85,6 @@ Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, a
 
 While the main map pack isn't always updated, its best to check this pack just incase any maps haven't been included yet, rather than having to redownload the whole thing, this includes all of my latest maps atm.
 
-[Weepers B3 & Abyss V3](https://bitbucket.org/KitRifty/slender-fortress/downloads/weepers_and_abyss.rar)
-
 [Atomics B3](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_atomics_b3.rar)
 
 [No Exit B1A (Remake of Narry's Noexit)](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_noexit_b1a.rar)
@@ -98,8 +96,6 @@ While the main map pack isn't always updated, its best to check this pack just i
 [Lobbys B2](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_lobbys_b2.rar)
 
 [Frost Run B4](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_frost_run_b4.rar)
-
-[Abyss V4B](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_the_abyss_v4b.rar)
 
 [Sewer Resurrection](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_sewer_b1a.rar)
 
@@ -116,6 +112,8 @@ While the main map pack isn't always updated, its best to check this pack just i
 [Gutters B2B](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_gutters_b2b.rar)
 
 [4Way V3 Fix](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_4way_v3_fix.rar)
+
+[Abyss R1](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_the_abyss_r1.rar)
 
 ## Special thanks: ##
 
