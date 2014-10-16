@@ -24,4 +24,4 @@ After that, create a .cfg file inside the directory that you would like your bos
 
 In order for Slender Fortress to actually utilize the config file(s) you just created, they have to be referenced in the _profiles_packs.cfg_ file. If you looked through the file earlier, you can easily see the example format provided in the header. Follow this format as you define your packs in it, keeping in mind any warnings or other noteworthy things it mentions.
 
-(page still under construction, more to come later)
+_(page still under construction, more to come later)_
