@@ -16,7 +16,7 @@ If a profile pack is set to autoload (defining and setting "autoload" to 1), it 
 
 Keep in mind that if you set a pack to autoload, it will _not_ appear in the endvotes as an option.
 
-Theoretically speaking, with this option you can potentially eliminate the profiles.cfg file altogether. However, for legacy support and compatibility reasons, it will still load first as it always has. 
+Theoretically speaking, with this option you can potentially eliminate the need for the profiles.cfg file altogether. However, for legacy support and compatibility reasons, it will still load first as it always has. 
 
 ## Voting for boss packs. How would that cut down download times?
 
