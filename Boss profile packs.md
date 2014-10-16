@@ -2,7 +2,7 @@ So you're adding bosses to your profiles.cfg file as usual, and then suddenly yo
 
 ...yeah. Maybe that's too big for comfort. So how can we deal with this?
 
-As of version **0.2.5**, server operators are now able to separate bosses into set groups by using **profile packs**. Profile packs are simply separate config files that contain bosses that follow the same _exact_ format as your profiles.cfg file. In other words, you can define bosses in it the same way as you do in your profiles.cfg file. 
+As of version **0.2.4b**, server operators are now able to separate bosses into set groups by using **profile packs**. Profile packs are simply separate config files that contain bosses that follow the same _exact_ format as your profiles.cfg file. In other words, you can define bosses in it the same way as you do in your profiles.cfg file. 
 
 The main advantage of profile packs is that you are now able to group your bosses in a more organized way, _without_ having to sift endlessly through hundreds of entries in one single file. Through selective loading by player votes, they can also allow you to cut down download times for new players, allowing them to join the server much more quickly and play with their friends!
 
