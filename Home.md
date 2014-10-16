@@ -85,15 +85,11 @@ Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, a
 
 While the main map pack isn't always updated, its best to check this pack just incase any maps haven't been included yet, rather than having to redownload the whole thing, this includes all of my latest maps atm.
 
-[Atomics B3](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_atomics_b3.rar)
-
 [No Exit B1A (Remake of Narry's Noexit)](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_noexit_b1a.rar)
 
 [Sector Six B1B (Incase you don't want to redownload the hellknight pack)](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_sector_six_b1b.rar)
 
 [Forgotten Tomb B2](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_forgotten_tomb_b2.rar)
-
-[Lobbys B2](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_lobbys_b2.rar)
 
 [Frost Run B4](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_frost_run_b4.rar)
 
