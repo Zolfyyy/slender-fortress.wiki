@@ -115,6 +115,8 @@ While the main map pack isn't always updated, its best to check this pack just i
 
 [Abyss R1](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_the_abyss_r1.rar)
 
+[Asylum Redux Fix](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_asylum_redux_fix.rar)
+
 ## Special thanks: ##
 
 **Mark J. Hadley (AgentParsec)** - for the entire concept of Slender itself, of course! And the static sound effects and ambient music as well.
