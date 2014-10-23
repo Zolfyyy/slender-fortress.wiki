@@ -79,6 +79,8 @@ Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, a
 
 [Easter Bunny (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Bunny.rar)
 
+[Bombinomicon (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Bombinomicon.rar)
+
 ## Optional content: ##
 
 [Glubbable's Map Pack](https://bitbucket.org/KitRifty/slender-fortress/downloads/glubs_maps_2014.rar)
