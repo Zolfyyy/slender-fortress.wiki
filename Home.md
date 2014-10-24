@@ -81,7 +81,7 @@ Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, a
 
 [Bombinomicon (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Bombinomicon.rar)
 
-[Villager (courtesy of Lunar Republic Gaming)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Villager.rar)
+[Villager (courtesy of Lunar Republic Gaming)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Villager.rar?pk=468614)
 
 ## Optional content: ##
 
