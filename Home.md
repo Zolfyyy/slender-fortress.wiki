@@ -85,6 +85,10 @@ Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, a
 
 ## Optional content: ##
 
+[Glubbable's Halloween Maps](https://bitbucket.org/KitRifty/slender-fortress/downloads/glubs_sf2_server_h_maps.rar)
+
+These maps are for halloween, it is recommended to set these up with a seperate mapcycle file so you can switch back to a normal rotation afterwards. These maps are identical to their counter parts but with visual & sound changes.
+
 [Glubbable's Map Pack](https://bitbucket.org/KitRifty/slender-fortress/downloads/glubs_maps_2014.rar)
 
 While the main map pack isn't always updated, its best to check this pack just incase any maps haven't been included yet, rather than having to redownload the whole thing, this includes all of my latest maps atm.
@@ -116,6 +120,8 @@ While the main map pack isn't always updated, its best to check this pack just i
 [Abyss R1](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_the_abyss_r1.rar)
 
 [Asylum Redux Fix](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_asylum_redux_fix.rar)
+
+[Mansion B2B](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_mansion_b2b.rar)
 
 ## Special thanks: ##
 
