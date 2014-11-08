@@ -67,6 +67,14 @@ Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, a
 
 -------------------------------
 
+[Containment Breach Update (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Containment_Breach.rar)
+
+-------------------------------
+
+[Five Rounds at Freddys Update (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Five%20Nights%20at%20Freddy.rar)
+
+-------------------------------
+
 [Glubs Boss Pack (29/08/2014)](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2_Boss_Pack_29_08_2014.rar)
 
 [TF2 Boss Pack (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/TF2.rar)
