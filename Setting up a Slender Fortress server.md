@@ -37,7 +37,7 @@ If you have a fast download server, go back into the .zip file and this time, op
 
 After the models, materials, and the sounds, the maps come next. Because of the large size of the majority of the maps, the "gameserver" and the "fastdl" folders of the maps have been separated into two different .zip files.
 
-Extract the maps from [here](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Maps%20(server).zip) onto your game server, and extract the maps from [here](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Maps%20(FastDL).zip) onto your fast download server. Download the ones that you need and extract them to their correct directories.
+Extract the maps from [here](http://www.mediafire.com/download/btcqep5759h8vys/sf2_maps.zip) onto your game server, and extract the maps from [here](http://www.mediafire.com/download/mu0xb5hrr5g2otg/sf2_maps_fastdl.zip) onto your fast download server. Download the ones that you need and extract them to their correct directories.
 
 **NOTE: IN ORDER FOR SF2 TO PROPERLY RUN YOUR MAP MUST HAVE A .NAV FILE!**
 
