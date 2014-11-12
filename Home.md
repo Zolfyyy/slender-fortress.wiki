@@ -21,9 +21,9 @@ Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, a
 
 [Required content pack (includes files for fast download server)](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Custom%20Content.zip)
 
-[Map pack (for your game server and/or client)](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Maps%20(server).zip)
+[Map pack (for your game server and/or client)](http://www.mediafire.com/download/btcqep5759h8vys/sf2_maps.zip)
 
-[Map pack (for your fast download server)](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Maps%20(FastDL).zip)
+[Map pack (for your fast download server)](http://www.mediafire.com/download/mu0xb5hrr5g2otg/sf2_maps_fastdl.zip)
 
 ## Bonus content: ##
 
