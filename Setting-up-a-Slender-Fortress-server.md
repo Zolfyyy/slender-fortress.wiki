@@ -23,7 +23,7 @@ Of course, having a gamemode name that includes "Slender" in it already tells yo
 
 ### Models, materials, and sounds ###
 
-Download the models, materials, and the sounds [here](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Custom%20Content.zip). Then when it is finished downloading, open up the "gameserver" folder and extract/upload all the contents directly into your game server.
+Download the models, materials, and the sounds [here](https://bitbucket.org/KitRifty/slender-fortress/downloads/SF2%20Custom%20Content.zip?pk=544398). Then when it is finished downloading, open up the "gameserver" folder and extract/upload all the contents directly into your game server.
 
 By now it should look something similar to this:
 
