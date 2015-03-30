@@ -37,6 +37,8 @@ Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, a
 
 [Cellars B4A Update](https://bitbucket.org/KitRifty/slender-fortress/downloads/slender_cellars_b4a.rar)
 
+[Amnesia Brute & The Manor (courtesy of Glubbable & Burnout6010)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Brute.rar)
+
 -------------------------------
 
 [Cry of Fear's Sawrunner (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Sawrunner.rar)
@@ -73,6 +75,8 @@ Welcome to the Slender Fortress Wiki! Any specific coding questions, comments, a
 
 [Five Rounds at Freddys Update (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/Five%20Nights%20at%20Freddy%20B4.rar)
 (Version B4 Update)
+
+[Five Rounds at Freddys 2 Update (courtesy of Glubbable)](https://bitbucket.org/KitRifty/slender-fortress/downloads/FNAF2.rar)
 
 -------------------------------
 
